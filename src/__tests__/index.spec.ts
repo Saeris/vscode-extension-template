@@ -1,4 +1,4 @@
-import { describe, it, expect, vi, beforeEach } from "vitest";
+import { describe, it, expect, vi, beforeEach } from "vite-plus/test";
 
 // `vscode` is provided by the extension host at runtime, not installed as a
 // package — mock it so the entry point can be unit-tested in a node env.
