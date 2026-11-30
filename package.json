@@ -35,26 +35,26 @@
   },
   "activationEvents": [],
   "devDependencies": {
-    "@saeris/configs": "^1.6.1",
+    "@saeris/configs": "^1.7.0",
     "@types/node": "^26.0.1",
     "@types/vscode": "^1.85.0",
     "@varlock/bumpy": "^1.18.0",
-    "@vitest/coverage-v8": "^4.1.9",
+    "@vitest/coverage-v8": "catalog:",
     "@vscode/vsce": "^3.2.0",
     "ovsx": "^0.10.0",
     "typescript": "6.0.3",
-    "vite-plus": "latest",
-    "vitest": "npm:@voidzero-dev/vite-plus-test@latest"
+    "vite-plus": "catalog:",
+    "vitest": "catalog:"
   },
   "resolutions": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@latest",
-    "vitest": "npm:@voidzero-dev/vite-plus-test@latest"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.3.8001",
+    "vitest": "5.1.1"
   },
   "engines": {
     "node": ">=22",
     "vscode": "^1.85.0"
   },
-  "packageManager": "yarn@4.17.0",
+  "packageManager": "yarn@4.19.0",
   "bumpy": {
     "buildCommand": "vp pack && vp exec vsce package --no-dependencies",
     "publishCommand": "vp exec vsce publish --no-dependencies && vp exec ovsx publish --no-dependencies",

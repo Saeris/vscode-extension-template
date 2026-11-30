@@ -1,4 +1,4 @@
-import { describe, it, expect, vi, beforeEach } from "vitest";
+import { describe, it, expect, vi, beforeEach } from "vite-plus/test";
 
 // `vscode` is provided by the extension host at runtime, not installed as a
 // package — mock it so the entry point can be unit-tested in a node env.
@@ -7,6 +7,7 @@ const registerCommand = vi.fn<
 >((_command, _callback) => ({ dispose: vi.fn<() => void>() }));
 const showInformationMessage = vi.fn<(message: string) => void>();
 
+// oxlint-disable-next-line vitest/prefer-import-in-mock -- the typed `import("vscode")` form needs the factory to return complete `commands` and `window` namespaces, so this partial stub would need a cast that removes the type checking the rule is for
 vi.mock("vscode", () => ({
   commands: { registerCommand },
   window: { showInformationMessage }

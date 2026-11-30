@@ -18,4 +18,6 @@ export function activate(context: vscode.ExtensionContext): void {
 }
 
 /** Called by VSCode when the extension is deactivated. */
-export function deactivate(): void {}
+export function deactivate(): void {
+  // Nothing to release yet: VSCode disposes `context.subscriptions` itself.
+}
