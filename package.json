@@ -35,7 +35,7 @@
   },
   "activationEvents": [],
   "devDependencies": {
-    "@saeris/configs": "^1.7.0",
+    "@saeris/configs": "^1.8.0",
     "@types/node": "^26.0.1",
     "@types/vscode": "^1.85.0",
     "@varlock/bumpy": "^1.18.0",
@@ -47,8 +47,8 @@
     "vitest": "catalog:"
   },
   "resolutions": {
-    "vite": "npm:@voidzero-dev/vite-plus-core@8.3.8001",
-    "vitest": "5.1.1"
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.4001",
+    "vitest": "5.1.2"
   },
   "engines": {
     "node": ">=22",
